@@ -1,7 +1,7 @@
 ## Revline Docs
+- [[Home]]
 
 ### Getting Started
-- [[Home]]
 - [[Set Up / Requirements]]
 - [[FAQs]]
 
