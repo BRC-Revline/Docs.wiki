@@ -20,5 +20,5 @@
 
 ---
 
-### Resources
-- [[BRC MapStation Docs](https://github.com/BRCMapStation/Docs/wiki)](https://github.com/BRCMapStation/Docs/wiki)
+### BRC MapStation
+- [BRC MapStation Docs](https://github.com/BRCMapStation/Docs/wiki)
