@@ -1,5 +1,5 @@
 Welcome to the Revline Docs wiki!
-This wiki will help you create custom race tracks for Revline using pre-existing [BRC MapStation Tools](https://github.com/BRCMapStation/Docs/wiki).
+This wiki will help you create custom race tracks for Revline using [BRC MapStation Tools](https://github.com/BRCMapStation/Docs/wiki).
 
 ## Getting Started
 - [[Set Up / Requirements]]
